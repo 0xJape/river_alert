@@ -1,0 +1,14 @@
+Body / UI: Inter (system fallback: -apple-system, Segoe UI, Roboto)
+Club name / headings: Poppins (weight 600–800, loaded from Google Fonts)
+Color Palette (Tailwind theme)
+
+Token	Value	Usage
+baseline-green	#3b82f6	Primary color (blue)
+baseline-green-dark	#2563eb	Hover/active state
+baseline-green-light	#dbeafe	Backgrounds/badges
+Note: Despite being named "green", your primary color is actually blue.
+
+UI Framework: Tailwind CSS v4
+Component style: Rounded corners (rounded-xl, rounded-2xl), soft shadows (shadow-sm), light gray backgrounds (bg-gray-50, bg-white)
+Background: #f9fafb (Tailwind gray-50)
+

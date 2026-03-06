@@ -1,0 +1,94 @@
+🌊 REQUIRED TABLES (Minimum Working System)
+
+You only need 3 core tables.
+
+1️⃣ stations
+
+Purpose:
+Stores monitoring locations and threshold values.
+
+You need this because:
+
+Each river location has different warning/danger levels
+
+System must compare water level against thresholds
+
+Required Fields:
+
+id (Primary Key)
+
+station_name
+
+river_name
+
+latitude
+
+longitude
+
+warning_level (cm)
+
+danger_level (cm)
+
+created_at
+
+2️⃣ water_readings
+
+Purpose:
+Stores all incoming sensor data.
+
+Every ESP32 reading must be stored here.
+
+Required Fields:
+
+id (Primary Key)
+
+station_id (Foreign Key → stations.id)
+
+water_level_cm
+
+status (Normal / Warning / Danger)
+
+recorded_at
+
+This table powers:
+
+Dashboard
+
+Chart
+
+Status display
+
+3️⃣ alerts
+
+Purpose:
+Stores triggered alerts.
+
+You should NOT rely only on readings. Alerts must be logged separately.
+
+Required Fields:
+
+id (Primary Key)
+
+station_id (Foreign Key)
+
+water_level_cm
+
+alert_type (Warning / Danger)
+
+message
+
+created_at
+
+resolved (0 or 1)
+
+This powers:
+
+Alert table
+
+Resolve feature
+
+Alert history
+
+✅ That’s the Minimum Required
+
+With just these 3 tables, your system will fully work.

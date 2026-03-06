@@ -1,0 +1,60 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Database files
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+riveralert.db
+
+# Build outputs
+dist/
+build/
+.vite/
+client/dist/
+server/dist/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# System files
+Thumbs.db
+desktop.ini
+
+# ESP32 build files (Arduino IDE)
+*.bin
+*.elf
+*.map
+
+# Python cache (if using any Python scripts)
+__pycache__/
+*.py[cod]
+
+# Backup files
+*.bak
+*.backup
+*.old

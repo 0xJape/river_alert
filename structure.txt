@@ -1,0 +1,166 @@
+1️⃣ Real-Time Monitoring Dashboard
+🔹 Live Water Level Display
+
+Shows latest water level per station (in cm)
+
+Updates automatically (polling every 5 seconds or via Socket.io)
+
+🔹 Status Indicator
+
+Color-coded alert system:
+
+🟢 Normal – Safe level
+
+🟡 Warning – Close monitoring
+
+🔴 Danger – Possible flooding
+
+Displayed as:
+
+Large status card
+
+Colored border/background
+
+Visual alert icon
+
+2️⃣ Multi-Station Monitoring
+
+If multiple rivers or locations:
+
+Display all stations in grid layout
+
+Each station has:
+
+Name
+
+River name
+
+Current level
+
+Status
+
+Last updated time
+
+Scalable for future expansion.
+
+3️⃣ Water Level Trend Graph
+📈 Historical Data Visualization
+
+Line graph showing:
+
+Last 24 hours
+
+Last 7 days
+
+Custom date range
+
+Features:
+
+Zoom in/out
+
+Hover to see exact reading
+
+Compare warning & danger thresholds visually
+
+4️⃣ Alert Management System
+🔔 Active Alerts Section
+
+Shows current Warning/Danger alerts
+
+Displays:
+
+Station name
+
+Water level
+
+Alert type
+
+Timestamp
+
+✔ Resolve Alert Feature
+
+Admin can mark alert as resolved
+
+Keeps log history
+
+5️⃣ Interactive Map View
+🗺 Station Mapping
+
+Displays stations on map
+
+Marker color reflects status:
+
+Green = Normal
+
+Yellow = Warning
+
+Red = Danger
+
+Clickable Markers
+
+View:
+
+Current water level
+
+Threshold values
+
+Last update time
+
+Very strong feature for demo.
+
+6️⃣ Reports & Data History
+📊 Data Table View
+
+Filter by:
+
+Date range
+
+Station
+
+Status
+
+📥 Export Feature
+
+Export CSV
+
+Print report
+
+Useful for LGU documentation.
+
+7️⃣ Threshold Configuration (Admin Feature)
+
+Admin can:
+
+Set warning level (cm)
+
+Set danger level (cm)
+
+Update thresholds anytime
+
+System automatically adjusts alert logic.
+
+8️⃣ System Status Indicator
+
+Display:
+
+Sensor connection status
+
+Last data received timestamp
+
+Offline detection:
+
+If no data in X minutes → show “Sensor Offline”
+
+9️⃣ Notification Simulation (Optional but Strong for Demo)
+
+Since it’s local:
+
+You can add:
+
+On-screen popup when danger detected
+
+Flashing red alert banner
+
+Alarm sound (optional)
+
+Makes demo powerful.
