@@ -12,7 +12,7 @@ You need the `riveralert` project folder containing:
 ### Step 1: Get the Files on Your Computer
 
 **Option A - Download from GitHub (Recommended):**
-1. Open browser and go to the GitHub repository (get URL from your instructor)
+1. Open browser: **https://github.com/0xJape/river_alert**
 2. Click the green **"Code"** button
 3. Click **"Download ZIP"**
 4. Once downloaded, find the ZIP file (usually in `Downloads` folder)
@@ -35,8 +35,8 @@ You need the `riveralert` project folder containing:
 ```bash
 # If you have Git installed
 cd C:\Users\User
-git clone https://github.com/YOUR_USERNAME/riveralert.git
-cd riveralert
+git clone https://github.com/0xJape/river_alert.git
+cd river_alert
 ```
 
 **💡 Tip:** If you put the files somewhere else (like `D:\Projects\riveralert`), remember to adjust the paths in the commands below!

@@ -22,8 +22,8 @@ A complete IoT solution for monitoring river water levels with dual ESP32 sensor
 
 **For Developers (using Git):**
 ```bash
-git clone https://github.com/YOUR_USERNAME/riveralert.git
-cd riveralert
+git clone https://github.com/0xJape/river_alert.git
+cd river_alert
 ```
 
 **Alternative:** Get the files from your instructor via USB drive or shared folder.

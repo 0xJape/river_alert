@@ -8,16 +8,17 @@ RiverAlert is a real-time river water level monitoring system with two ESP32 sen
 ## � Getting the Project Files
 
 ### Option 1: Download from GitHub (Recommended)
-1. Visit the GitHub repository (URL provided by instructor)
+1. Visit: **https://github.com/0xJape/river_alert**
 2. Click the green **"Code"** button
 3. Select **"Download ZIP"**
 4. Extract to `C:\Users\User\`
-5. Rename from `riveralert-main` to `riveralert`
+5. Rename from `river_alert-main` to `riveralert`
 
 ### Option 2: Clone with Git (Advanced)
 ```bash
 cd C:\Users\User
-git clone https://github.com/YOUR_USERNAME/riveralert.git
+git clone https://github.com/0xJape/river_alert.git
+cd river_alert
 ```
 
 ### Option 3: Transfer from USB/Shared Drive
