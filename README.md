@@ -17,7 +17,7 @@ A complete IoT solution for monitoring river water levels with dual ESP32 sensor
 1. Click the green **"Code"** button at the top of this page
 2. Click **"Download ZIP"**
 3. Extract the ZIP file to `C:\Users\User\`
-4. Rename folder from `riveralert-main` to `riveralert`
+4. Folder will be named `river_alert-main` - you can rename to `riveralert` if preferred
 5. Follow the [QUICK_START.md](docs/QUICK_START.md) guide
 
 **For Developers (using Git):**
@@ -25,6 +25,8 @@ A complete IoT solution for monitoring river water levels with dual ESP32 sensor
 git clone https://github.com/0xJape/river_alert.git
 cd river_alert
 ```
+
+**💡 Note:** Folder can be named `river_alert` or `riveralert` - just adjust paths in commands accordingly.
 
 **Alternative:** Get the files from your instructor via USB drive or shared folder.
 

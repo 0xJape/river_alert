@@ -18,8 +18,10 @@ You need the `riveralert` project folder containing:
 4. Once downloaded, find the ZIP file (usually in `Downloads` folder)
 5. Right-click the ZIP file → **Extract All**
 6. Choose `C:\Users\User\` as destination
-7. Rename the extracted folder from `riveralert-main` to `riveralert`
-8. Final path should be: `C:\Users\User\riveralert`
+7. Folder will be named `river_alert-main` (you can keep this or rename to `riveralert`)
+8. Final path: `C:\Users\User\river_alert-main\` or `C:\Users\User\riveralert\`
+
+**💡 Note:** The folder name doesn't matter as long as you adjust paths in commands below!
 
 **Option B - From USB Drive:**
 1. Copy the entire `riveralert` folder from USB
@@ -41,7 +43,7 @@ cd river_alert
 
 **💡 Tip:** If you put the files somewhere else (like `D:\Projects\riveralert`), remember to adjust the paths in the commands below!
 
-**⚠️ Important:** Make sure the final folder is named `riveralert` (not `riveralert-main` or `riveralert-master`).
+**⚠️ Important:** The folder name can be `river_alert`, `river_alert-main`, or `riveralert` - just make sure to use the correct path in your commands!
 
 ### Step 2: Open PowerShell (Command Line)
 
