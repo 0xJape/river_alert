@@ -1,20 +1,16 @@
 #include <Arduino.h>
 #include <WiFi.h>
 #include <HTTPClient.h>
-#include <ESPmDNS.h>
 
 // ─── WiFi Credentials ────────────────────────────────────────────────────────
 const char* WIFI_SSID = "Riveralert";
 const char* WIFI_PASS = "";
 
 // ─── Server Config ────────────────────────────────────────────────────────────
-// mDNS service discovery - will automatically find "riveralert-server.local"
-const char* MDNS_SERVICE = "riveralert-server";  // Server hostname
-const int   SERVER_PORT  = 3001;
-const int   STATION_ID   = 2;
-
-// Server IP (will be resolved via mDNS)
-String serverIP = "";  // Discovered dynamically
+// Using Bonjour/mDNS hostname instead of IP address
+const char* SERVER_IP   = "riveralert-server";
+const int   SERVER_PORT = 3001;
+const int   STATION_ID  = 2;
 
 // Full POST URL
 String serverURL;
@@ -46,6 +42,9 @@ void setup() {
   pinMode(ledPin, OUTPUT);
   digitalWrite(ledPin, HIGH);  // LED always on when powered
 
+  // Build server URL
+  serverURL = "http://" + String(SERVER_IP) + ":" + String(SERVER_PORT) + "/api/esp32/data";
+
   delay(2000);
 
   // Connect WiFi
@@ -60,25 +59,6 @@ void setup() {
 
   if (WiFi.status() == WL_CONNECTED) {
     Serial.println("\n[WiFi] Connected! IP: " + WiFi.localIP().toString());
-    
-    // Start mDNS
-    if (!MDNS.begin("riveralert-node2")) {
-      Serial.println("[mDNS] Failed to start");
-    } else {
-      Serial.println("[mDNS] Started as riveralert-node2.local");
-    }
-    
-    // Discover server via mDNS
-    Serial.println("[mDNS] Looking for " + String(MDNS_SERVICE) + ".local...");
-    IPAddress serverIPAddr = MDNS.queryHost(MDNS_SERVICE);
-    
-    if (serverIPAddr.toString() != "0.0.0.0") {
-      serverIP = serverIPAddr.toString();
-      Serial.println("[mDNS] Found server at: " + serverIP);
-    } else {
-      Serial.println("[mDNS] Server not found, will retry in loop");
-    }
-    
   } else {
     Serial.println("\n[WiFi] Failed. Will retry in loop.");
   }
@@ -119,21 +99,7 @@ void loop() {
 
   // ── Send to server ──────────────────────────────────────────
   if (WiFi.status() == WL_CONNECTED) {
-    // Re-discover server if not found yet
-    if (serverIP == "" || serverIP == "0.0.0.0") {
-      Serial.println("[mDNS] Retrying server discovery...");
-      IPAddress serverIPAddr = MDNS.queryHost(MDNS_SERVICE);
-      if (serverIPAddr.toString() != "0.0.0.0") {
-        serverIP = serverIPAddr.toString();
-        Serial.println("[mDNS] Found server at: " + serverIP);
-      }
-    }
-    
-    if (serverIP != "" && serverIP != "0.0.0.0") {
-      postToServer(water_level, distance_cm);
-    } else {
-      Serial.println("[Error] Server IP not resolved yet");
-    }
+    postToServer(water_level, distance_cm);
   } else {
     WiFi.reconnect();
   }
@@ -143,18 +109,15 @@ void loop() {
 
 // ─── POST to RiverAlert Server ────────────────────────────────────────────────
 void postToServer(float water_level, float distance_cm) {
-  // Build URL dynamically with discovered IP
-  String url = "http://" + serverIP + ":" + String(SERVER_PORT) + "/api/esp32/data";
-  
   HTTPClient http;
-  http.begin(url);
+  http.begin(serverURL);
   http.addHeader("Content-Type", "application/json");
 
   String body = "{\"station_id\":" + String(STATION_ID)
               + ",\"water_level_cm\":" + String(water_level, 2)
               + ",\"distance_cm\":" + String(distance_cm, 2) + "}";
 
-  Serial.println("[HTTP] POST " + url);
+  Serial.println("[HTTP] POST " + serverURL);
   Serial.println("[HTTP] Body: " + body);
 
   int httpCode = http.POST(body);
