@@ -4,12 +4,12 @@
 #include <HardwareSerial.h>
 
 // ─── WiFi Credentials ────────────────────────────────────────────────────────
-const char* WIFI_SSID = "PLDTHOMEFIBRxSQ9R";
-const char* WIFI_PASS = "GayoFamily@2025!";
+const char* WIFI_SSID = "Riveralert";
+const char* WIFI_PASS = "88888888";
 
 // ─── Server Config ────────────────────────────────────────────────────────────
 // Using Bonjour/mDNS hostname instead of IP address
-const char* SERVER_IP   = "jaypee.local";
+const char* SERVER_IP   = "alexis.local";
 const int   SERVER_PORT = 3001;
 const int   STATION_ID  = 1;
 
@@ -36,7 +36,7 @@ HardwareSerial sim800(2);         // UART2
 const int simRX = 16;
 const int simTX = 17;
 
-const String PHONE_NUMBER = "+639624206885";
+const String PHONE_NUMBER = "+63";
 
 // ─── Thresholds (mirror your DB settings) ─────────────────────────────────────
 const float WARNING_CM = 80.0;

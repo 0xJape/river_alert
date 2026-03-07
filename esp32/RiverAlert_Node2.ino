@@ -3,14 +3,14 @@
 #include <HTTPClient.h>
 
 // ─── WiFi Credentials ────────────────────────────────────────────────────────
-const char* WIFI_SSID = "PLDTHOMEFIBRxSQ9R";
-const char* WIFI_PASS = "GayoFamily@2025!";
+const char* WIFI_SSID = "Riveralert";
+const char* WIFI_PASS = "88888888";
 
 // ─── Server Config ────────────────────────────────────────────────────────────
 // Using Bonjour/mDNS hostname instead of IP address
-const char* SERVER_IP   = "jaypee.local";
+const char* SERVER_IP   = "alexis.local";
 const int   SERVER_PORT = 3001;
-const int   STATION_ID  = 2;          // ← Node 2 (Downstream)
+const int   STATION_ID  = 2;
 
 // Full POST URL
 String serverURL;
