@@ -1,0 +1,44 @@
+===============================================
+   HOW TO START RIVERALERT - FOR BEGINNERS
+===============================================
+
+EASY METHOD (Recommended for Kids/Beginners):
+----------------------------------------------
+1. Find the file: START_RIVERALERT.bat
+2. Double-click it
+3. Wait for windows to open (keep them open!)
+4. Browser will open automatically to the dashboard
+5. Start monitoring water levels!
+
+SILENT METHOD (No Console Windows):
+-------------------------------------
+1. Find the file: START_RIVERALERT_HIDDEN.vbs
+2. Double-click it
+3. Click OK on the popup messages
+4. Browser will open automatically
+5. System runs in background (invisible)
+
+TO STOP RIVERALERT:
+-------------------
+- If using START_RIVERALERT.bat:
+  * Just close all the black windows that opened
+
+- If using START_RIVERALERT_HIDDEN.vbs:
+  * Double-click: STOP_RIVERALERT.bat
+  * OR press Ctrl+Alt+Delete → Task Manager
+  * Find "Node.js" and click "End Task"
+
+IMPORTANT NOTES:
+----------------
+✓ First time will take longer (installing dependencies)
+✓ Keep the windows open while using the system
+✓ Dashboard opens at: http://localhost:5173
+✓ If it doesn't open, type that address in your browser
+
+NEED HELP?
+----------
+- Check docs/TROUBLESHOOTING.md
+- Ask your teacher/instructor
+- Make sure Node.js is installed first!
+
+===============================================

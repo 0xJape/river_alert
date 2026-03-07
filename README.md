@@ -8,7 +8,18 @@ A complete IoT solution for monitoring river water levels with dual ESP32 sensor
 ![React](https://img.shields.io/badge/React-18-61dafb)
 
 ---
+## 🚀 Quick Start for Beginners
 
+**Easiest Way to Run (For Kids/Non-Technical Users):**
+
+1. Make sure [Node.js](https://nodejs.org) is installed
+2. Download this project (see below)
+3. **Double-click:** `START_RIVERALERT.bat`
+4. Wait for browser to open automatically!
+
+📝 See `HOW_TO_USE.txt` in the project folder for detailed instructions.
+
+---
 ## � Getting Started
 
 ### Download this Project

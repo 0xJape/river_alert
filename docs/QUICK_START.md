@@ -1,5 +1,25 @@
 # RiverAlert Quick Start Guide
 
+## 🎯 Super Easy Method (Recommended for Beginners!)
+
+**If you just want to run the system quickly:**
+
+1. **Make sure Node.js is installed** - Download from https://nodejs.org (choose LTS version)
+2. **Get the project files** (see Step 1 below if you don't have them yet)
+3. **Double-click:** `START_RIVERALERT.bat` in the riveralert folder
+4. **Wait** - First time takes ~2 minutes to install everything
+5. **Browser opens automatically** - Dashboard is ready!
+
+📝 **Read `HOW_TO_USE.txt`** in the project folder for more details.
+
+💡 **Two launcher options:**
+- `START_RIVERALERT.bat` - Shows console windows (easier to see what's happening)
+- `START_RIVERALERT_HIDDEN.vbs` - Runs silently in background (cleaner look)
+
+**To stop:** Double-click `STOP_RIVERALERT.bat` or close the console windows.
+
+---
+
 ## 📦 Starting from Scratch (First Time Setup)
 
 ### Step 0: What You Have
